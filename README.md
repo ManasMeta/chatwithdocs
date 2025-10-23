@@ -39,5 +39,5 @@ python qabot.py
 
 Here’s a screenshot of the chatbot in action:
 
-![PDF Chatbot Screenshot](assets/screenshot.png)
+![PDF Chatbot Screenshot](assets/Screenshot.png)
 
